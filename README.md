@@ -1,62 +1,52 @@
-# 🛡️ Sentinel-AI
+# Sentinel AI | Regulatory Document Automation
 
-> **Automação Inteligente de Back-office para Documentos Regulatórios**  
-> Sistema de produção com arquitetura multi-agente, RAG avançado e compliance auditável
+**Multi-agent architecture for AI-assisted regulatory document processing and audit-oriented workflows.**
 
-[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/downloads/)
-[![FastAPI](https://img.shields.io/badge/FastAPI-0.109+-green.svg)](https://fastapi.tiangolo.com/)
-[![LangGraph](https://img.shields.io/badge/LangGraph-Latest-purple.svg)](https://github.com/langchain-ai/langgraph)
-[![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+![Python](https://img.shields.io/badge/Python-3.11%2B-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-238636)
 
-## 🎯 O Problema que Resolvemos
+## Business problem
 
-Empresas de fintech, saúde e legal processam **milhares de documentos regulatórios mensalmente**. O processo manual é:
-- **Lento**: 15-30 minutos por documento
-- **Caro**: US$ 50-100 por hora de analista
-- **Propenso a erros**: 5-10% de taxa de erro humano
-- **Não escalável**: Gargalo em picos de volume
+Regulated organizations need to process documents consistently while maintaining human oversight and traceability. Sentinel AI explores how document retrieval, model orchestration and structured back-office workflows could support that process.
 
-**Sentinel-AI automatiza 80% deste processo**, mantendo supervisão humana apenas para casos complexos.
+## Documented architecture
 
-## 📊 Métricas de Performance
+| Area | Technologies considered in the project |
+|---|---|
+| Application | Python, FastAPI, LangGraph, MCP |
+| Retrieval and storage | Weaviate, PostgreSQL |
+| AI integrations | Cohere, Anthropic Claude |
+| Observability | LangSmith, Prometheus, Grafana |
+| Infrastructure | Docker, Terraform, Kubernetes, GitHub Actions |
 
-| Métrica | Manual | Sentinel-AI | Ganho |
-|---------|--------|-------------|-------|
-| **Tempo de processamento** | 20 min/doc | 2 min/doc | **10x mais rápido** |
-| **Custo por documento** | $33 | $0.50 | **98.5% redução** |
-| **Precisão** | 90-95% | 97%+ | **+7% acurácia** |
-| **Throughput diário** | 24 docs | 240 docs | **10x capacidade** |
+The table describes the design and planned stack, not a guarantee that every integration is fully implemented or deployed.
 
-## 🚀 Quick Start
+## Getting started
 
 ```bash
-# 1. Clone e configure
-git clone https://github.com/[seu-usuario]/sentinel-ai.git
+git clone https://github.com/jacquesbelmont/sentinel-ai.git
 cd sentinel-ai
 cp .env.example .env
-
-# 2. Inicie com Docker
-docker-compose up -d
-
-# 3. Acesse
-# API: http://localhost:8000/docs
-# Dashboard: http://localhost:3000
+docker compose up -d
 ```
 
-## 📖 Documentação
+Review [Getting started](GETTING_STARTED.md) and [Quickstart](QUICKSTART.md) before running. Configure only your own credentials and use synthetic documents.
 
-- [Arquitetura](docs/architecture/OVERVIEW.md) - Design do sistema
-- [Guia de Deploy](docs/guides/DEPLOYMENT.md) - Deploy em produção
-- [API Reference](docs/api/README.md) - Documentação da API
-- [MCP Integration](docs/guides/MCP.md) - Model Context Protocol
+## Technical documentation
 
-## 🏗️ Stack Tecnológica
+- [Architecture](ARCHITECTURE.md) and [development plan](DEVELOPMENT_PLAN.md)
+- [Technical guide](TECHNICAL_GUIDE.md)
+- [Deployment](DEPLOYMENT.md)
+- [AIOS integration](AIOS_INTEGRATION.md)
+- `src/` and `tests/` — implementation and test scaffolding.
 
-**Core**: Python 3.11+, FastAPI, LangGraph, MCP  
-**AI/Data**: Weaviate, PostgreSQL, Cohere, Anthropic Claude  
-**Observability**: LangSmith, Prometheus, Grafana  
-**DevOps**: Docker, Terraform, GitHub Actions, Kubernetes
+## Scope and validation
 
-## 📄 Licença
+This is an engineering portfolio project. Earlier documentation included illustrative estimates for automation, accuracy, costs and throughput; those numbers should not be treated as measured benchmarks without reproducible datasets, baselines and logs. No regulatory compliance certification or deployment is asserted.
 
-MIT License - veja [LICENSE](LICENSE) para detalhes
+## License
+
+[MIT](LICENSE).
+
+[Author: Jacques Belmont](https://github.com/jacquesbelmont)
